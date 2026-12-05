@@ -36,3 +36,10 @@ print(algo, age)
 algo = 25
 age = "Angel"
 print(age, algo)
+
+# 'Forzar' el tipo
+address: str = "Mi dirección"
+address = 32
+print(address, type(address))
+address = True
+address = 1.1
