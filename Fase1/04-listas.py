@@ -20,3 +20,28 @@ print(my_other_list.count(35)) # 2
 
 print(my_list + my_other_list)  # Increíble, concatena y une las listas
 
+my_other_list.append("Pedraza")
+print(my_other_list)
+
+my_other_list.insert(2, False)
+print(my_other_list)
+
+my_new_list = my_other_list.copy() # COPIA por valor
+
+my_other_list.remove(35) # Elimina el primero
+print(my_other_list)
+print(my_other_list.pop())
+print(my_other_list.pop(1))
+
+my_other_list.reverse()
+print(my_other_list)
+my_other_list.clear()
+print(my_other_list)
+
+print(my_new_list)
+my_list.reverse()
+my_list.sort()
+print(my_list)
+
+my_other_list = [35, 1.77, "Angel", True, 35, "Eduardo"]
+print(my_other_list[0:3])
