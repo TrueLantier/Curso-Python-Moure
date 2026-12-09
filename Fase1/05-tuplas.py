@@ -16,3 +16,8 @@ print(my_other_tuple.index("Angel"))
 my_sum_tuple = my_tuple + my_other_tuple
 print(my_sum_tuple)
 print(my_sum_tuple[0:5:2])
+
+my_tuple = list(my_tuple)
+print(my_tuple)
+
+del my_other_tuple # Borrado completo
