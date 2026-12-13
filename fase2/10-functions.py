@@ -17,3 +17,15 @@ def print_name(name, surname):
     print(f"{name} {surname}")
 
 print_name(surname="Dynas", name= "Hamel")
+
+def print_name_with_default(name, surname, alias = "Sin alias"): # Valor por defecto
+    print(f"{name} {surname} {alias}")
+
+print_name_with_default("Hamel", "Dynas", "Muerte")
+print_name_with_default("Hamel", "Dynas")
+
+def print_texts(*text):
+    print(type(text))
+    for text in text:
+        print(text)
+print_texts("Hola", "Python")
